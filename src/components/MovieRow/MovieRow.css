@@ -1,0 +1,14 @@
+.movie-row {
+  margin: 30px 20px;
+}
+
+.movie-row h2 {
+  margin-left: 10px;
+}
+
+.movie-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px;
+}
